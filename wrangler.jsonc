@@ -1,0 +1,19 @@
+{
+  "name": "strelingoaddonabi",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-03-07",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "workers_dev": false,
+  "preview_urls": true,
+  "observability": {
+    "enabled": true
+  },
+  "cache": {
+    "enabled": true
+  },
+  "vars": {
+    "ENABLE_DIRECT_SERVING": "true"
+  }
+}
